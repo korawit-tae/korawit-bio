@@ -1,5 +1,4 @@
 const links=[
-  ['◈','AI Career Roadmap','roadmap'],
   ['◉','GitHub','https://github.com/korawit-tae'],
   ['◎','Instagram','https://www.instagram.com/_krwisemipro/'],
   ['f','Facebook','https://www.facebook.com/kr.wichy.chu.leuxn'],
