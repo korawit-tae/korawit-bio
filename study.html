@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ตารางเรียนและการอ่านหนังสือรายวัน</title>
+  <meta name="description" content="ตารางการเรียนเสริมรายสัปดาห์และรายวันสำหรับวิชาคอมพิวเตอร์ คณิตศาสตร์ ภาษาอังกฤษ และโปรเจกต์">
+  <link rel="icon" type="image/png" href="Logo.png">
+  <link rel="stylesheet" href="style.css">
+  <style>
+	.study{position:relative;z-index:1;width:min(100%,860px);margin:0 auto;padding:10vh 24px 64px}
+	.study header{text-align:center}
+	.study h1{margin:0 0 8px;font:500 clamp(28px,5vw,42px)/1.2 Taviraj,serif}
+	.study h2{margin:48px 0 18px;text-align:center;font:500 22px Taviraj,serif;color:var(--gold)}
+	.study h3{margin:0 0 8px;font:500 17px Taviraj,serif}
+	.intro,.note{max-width:620px;margin:0 auto;color:var(--muted);line-height:1.8;text-align:center}
+	.card{background:#10141eaa;border:1px solid var(--line);border-radius:2px;backdrop-filter:blur(6px);padding:16px 20px}
+	.hours{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+	.hour{text-align:center}.hour b{display:block;color:var(--gold);font-size:22px}.hour span{color:var(--muted);font-size:13px}
+	.schedule{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+	.day{min-height:190px}.day-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;color:var(--gold)}
+	.session{display:grid;grid-template-columns:82px 1fr;gap:10px;padding:9px 0;border-top:1px solid var(--line)}
+	.session time{color:var(--gold);font-size:13px}.session b{display:block;margin-bottom:3px}.session p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}
+	.focus{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.focus .card{text-align:center}.focus b{display:block;color:var(--gold);font-size:18px}
+	.tracker{display:grid;gap:8px}.tracker label{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line);background:#10141e88}.tracker input{width:18px;height:18px;accent-color:var(--gold)}.tracker input:checked+span{text-decoration:line-through;color:var(--muted)}
+	.year-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.year-grid h3{color:var(--gold)}.year-grid ul{margin:0;padding-left:18px;color:var(--muted);line-height:1.75;font-size:14px}
+	.rules{display:grid;gap:8px}.rules p{margin:0;color:var(--muted);line-height:1.7}
+	.links{margin-top:32px}.study-links{display:flex;justify-content:center;gap:10px}.study-links .link{width:min(100%,280px)}
+	@media(max-width:620px){.hours,.schedule,.focus,.year-grid{grid-template-columns:1fr}.session{grid-template-columns:70px 1fr}.study{padding-top:13vh}}
+  </style>
+</head>
+<body>
+  <main class="study">
+	<header>
+	  <h1>ตารางเรียนและกิจวัตรรายวัน</h1>
+	  <p class="tag">14 ชั่วโมงต่อสัปดาห์ · แยกจากเวลาเรียนมหาวิทยาลัย</p>
+	  <div class="divider" style="margin-top:18px"></div>
+	  <p class="intro">เน้นความสม่ำเสมอ ควบคู่กับ Computer Science, Programming, Mathematics, English/TOEIC และ GitHub Projects</p>
+	</header>
+
+	<h2>เป้าหมายต่อสัปดาห์</h2>
+	<div class="hours">
+	  <section class="card hour"><b>4 ชม.</b><span>Programming</span></section>
+	  <section class="card hour"><b>3 ชม.</b><span>Mathematics</span></section>
+	  <section class="card hour"><b>3 ชม.</b><span>English / TOEIC</span></section>
+	  <section class="card hour"><b>2 ชม.</b><span>Project / GitHub</span></section>
+	  <section class="card hour"><b>2 ชม.</b><span>ทบทวนมหาวิทยาลัย</span></section>
+	  <section class="card hour"><b>14 ชม.</b><span>รวม · เฉลี่ย 2 ชม./วัน</span></section>
+	</div>
+
+	<h2>ตารางอ่านหนังสือรายวัน</h2>
+	<div class="schedule">
+	  <section class="card day"><div class="day-head"><h3>จันทร์</h3><span>2 ชม.</span></div><div class="session"><time>09:30–10:30</time><div><b>Programming</b><p>Python และฝึกเขียนโค้ด</p></div></div><div class="session"><time>18:30–19:30</time><div><b>ทบทวนมหาวิทยาลัย</b><p>สรุปบทเรียนและทำงานที่ได้รับ</p></div></div></section>
+	  <section class="card day"><div class="day-head"><h3>อังคาร</h3><span>2 ชม.</span></div><div class="session"><time>09:30–10:30</time><div><b>Mathematics</b><p>พีชคณิตและฟังก์ชัน</p></div></div><div class="session"><time>18:30–19:30</time><div><b>TOEIC Listening</b><p>ฝึกฟังและตรวจคำตอบ</p></div></div></section>
+	  <section class="card day"><div class="day-head"><h3>พุธ</h3><span>2 ชม.</span></div><div class="session"><time>09:30–10:30</time><div><b>Programming / DSA</b><p>ฝึกโจทย์โครงสร้างข้อมูล</p></div></div><div class="session"><time>18:30–19:30</time><div><b>TOEIC Reading</b><p>ฝึกอ่านและจับใจความ</p></div></div></section>
+	  <section class="card day"><div class="day-head"><h3>พฤหัสบดี</h3><span>2 ชม.</span></div><div class="session"><time>09:30–10:30</time><div><b>Mathematics</b><p>ทำแบบฝึกหัดและแก้จุดที่อ่อน</p></div></div><div class="session"><time>18:30–19:30</time><div><b>Programming Practice</b><p>เขียนโปรแกรมด้วยตนเอง</p></div></div></section>
+	  <section class="card day"><div class="day-head"><h3>ศุกร์</h3><span>2 ชม.</span></div><div class="session"><time>09:30–10:30</time><div><b>English</b><p>Vocabulary และ Grammar</p></div></div><div class="session"><time>18:30–19:30</time><div><b>Project / GitHub</b><p>พัฒนาและอัปเดตโปรเจกต์</p></div></div></section>
+	  <section class="card day"><div class="day-head"><h3>เสาร์</h3><span>3 ชม.</span></div><div class="session"><time>09:00–11:00</time><div><b>Programming Project</b><p>ทำฟีเจอร์ให้เป็นชิ้นงาน</p></div></div><div class="session"><time>13:00–14:00</time><div><b>Mathematics Practice</b><p>ทำโจทย์ทบทวนประจำสัปดาห์</p></div></div></section>
+	  <section class="card day"><div class="day-head"><h3>อาทิตย์</h3><span>2 ชม.</span></div><div class="session"><time>09:00–10:00</time><div><b>TOEIC Review</b><p>ทำข้อสอบย่อยหรือทบทวนข้อผิดพลาด</p></div></div><div class="session"><time>10:00–11:00</time><div><b>Weekly Review</b><p>สรุปผลและวางแผนสัปดาห์ถัดไป</p></div></div></section>
+	</div>
+
+	<h2>วงจรการเรียน 60 นาที</h2>
+	<div class="focus">
+	  <section class="card"><b>15 นาที</b><h3>ทบทวน</h3><p>ดูเรื่องเดิมและข้อผิดพลาด</p></section>
+	  <section class="card"><b>25 นาที</b><h3>เนื้อหาใหม่</h3><p>อ่าน เรียน หรือทำความเข้าใจ</p></section>
+	  <section class="card"><b>20 นาที</b><h3>ลงมือทำ</h3><p>เขียนโค้ด ทำโจทย์ หรือทดสอบ</p></section>
+	</div>
+
+	<h2>เนื้อหาตามช่วงปี</h2>
+	<div class="year-grid">
+	  <section class="card"><h3>ปี 1 · Foundation</h3><ul><li>Python, OOP, Git/GitHub</li><li>Arithmetic, Algebra, Functions</li><li>Discrete Math และ Logic</li><li>TOEIC เป้าหมาย 500–600</li></ul></section>
+	  <section class="card"><h3>ปี 2 · Software</h3><ul><li>DSA, SQL, Python ระดับกลาง</li><li>Backend API, Database, Testing</li><li>Linear Algebra, Probability, Statistics</li><li>TOEIC เป้าหมาย 650–750</li></ul></section>
+	  <section class="card"><h3>ปี 3 · AI/ML</h3><ul><li>NumPy/Pandas, Scikit-learn</li><li>Deep Learning, PyTorch</li><li>NLP หรือ Computer Vision</li><li>Research และ TOEIC 750–850</li></ul></section>
+	  <section class="card"><h3>ปี 4 · Career</h3><ul><li>Docker, Cloud, CI/CD, MLOps</li><li>โปรเจกต์พร้อมสาธิตและฝึกงาน</li><li>Resume, GitHub และสัมภาษณ์</li><li>TOEIC เป้าหมาย 800–900</li></ul></section>
+	  <section class="card"><h3>หลังจบปริญญาตรี</h3><ul><li>งาน Junior Backend/Software 1 ปี</li><li>เก็บประสบการณ์และเงินออม</li><li>เตรียม IELTS/TOEFL</li><li>สมัครทุนและปริญญาโทเชิงวิจัย</li></ul></section>
+	</div>
+
+	<h2>Weekly Study Tracker</h2>
+	<div class="tracker card">
+	  <label><input type="checkbox"><span>Programming — เรียนและฝึกตามแผน</span></label>
+	  <label><input type="checkbox"><span>Mathematics — ทำแบบฝึกหัดอย่างน้อย 10 ข้อ</span></label>
+	  <label><input type="checkbox"><span>TOEIC Listening — ฝึกฟังและตรวจคำตอบ</span></label>
+	  <label><input type="checkbox"><span>TOEIC Reading — ฝึกอ่านและตรวจคำตอบ</span></label>
+	  <label><input type="checkbox"><span>Vocabulary — เรียนคำศัพท์ใหม่ประมาณ 20 คำ</span></label>
+	  <label><input type="checkbox"><span>Project / GitHub — มีความคืบหน้าในโปรเจกต์</span></label>
+	  <label><input type="checkbox"><span>Weekly Review — สรุปผลงานและวางแผนสัปดาห์ถัดไป</span></label>
+	</div>
+
+	<h2>กฎการเรียนต่อเนื่อง</h2>
+	<section class="card rules">
+	  <p>1. งานมหาวิทยาลัยและการสอบมีลำดับความสำคัญสูงกว่า</p>
+	  <p>2. เรียนสม่ำเสมอ ดีกว่าเร่งเรียนหลายชั่วโมงในวันเดียว</p>
+	  <p>3. Programming ต้องลงมือเขียนโค้ด และ Mathematics ต้องทำโจทย์เอง</p>
+	  <p>4. หากไม่ทัน ให้ย้ายงานไปวันถัดไป ไม่บังคับลดเวลาพักผ่อน</p>
+	  <p>5. ทบทวนข้อผิดพลาดและวัดความก้าวหน้าจากผลงาน ไม่ใช่ชั่วโมงเพียงอย่างเดียว</p>
+	</section>
+
+	<nav class="study-links" aria-label="นำทาง"><a class="link" href="/">กลับหน้าหลัก</a><a class="link" href="/roadmap">AI Career Roadmap</a></nav>
+  </main>
+  <script>
+	const boxes=[...document.querySelectorAll('.tracker input')];
+	let saved=[];
+	try{const value=JSON.parse(localStorage.getItem('study-weekly')||'[]');saved=Array.isArray(value)?value:[]}catch(e){saved=[]}
+	boxes.forEach((box,index)=>{box.checked=!!saved[index];box.onchange=()=>{try{localStorage.setItem('study-weekly',JSON.stringify(boxes.map(item=>item.checked)))}catch(e){}}});
+  </script>
+</body>
+</html>
