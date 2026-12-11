@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI Career Roadmap 2026–2029</title>
-  <meta name="description" content="เส้นทางจากนักศึกษา Computer Science สู่ AI/ML Engineer และ AI Research Scientist ช่วงปี 2026–2029">
+  <title>AI Career & Academic Roadmap 2026–2031</title>
+  <meta name="description" content="Roadmap จากนักศึกษา Computer Science สู่งาน Software/Backend, AI/ML และปริญญาโทเชิงวิจัย">
   <link rel="icon" type="image/png" href="Logo.png">
   <link rel="stylesheet" href="style.css">
   <style>
@@ -32,7 +32,7 @@
     .progress-title strong{color:var(--gold);font-size:28px}
     .progress-bar{height:8px;overflow:hidden;border:1px solid var(--line);border-radius:99px;background:#030509}
     .progress-bar span{display:block;width:0;height:100%;background:linear-gradient(90deg,#a98a45,var(--gold));transition:width .35s ease}
-    .progress-meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+    .progress-meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:14px}
     .metric{padding:10px;border:1px solid var(--line);border-radius:2px;text-align:center}
     .metric b{display:block;color:var(--gold);font-size:16px}
     .metric span{color:var(--muted);font-size:12px}
@@ -50,7 +50,10 @@
     .project-card p{margin:0}
     .project-card .tech{margin-top:8px;color:var(--gold);font-size:13px}
     .project-card:hover:not(.empty){border-color:#c9a24b8c;transform:translateY(-2px)}
-    @media(max-width:560px){.progress-meta,.projects{grid-template-columns:1fr}.progress-title{align-items:center}}
+    .score-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+    .score-field{display:flex;align-items:center;justify-content:center;gap:8px;color:var(--muted);font-size:14px}
+    .score-field input{width:82px;padding:7px 8px;border:1px solid var(--line);border-radius:2px;color:var(--text);background:#030509;font:500 15px Sarabun,sans-serif}
+    @media(max-width:560px){.progress-meta,.projects,.score-fields{grid-template-columns:1fr}.progress-title{align-items:center}}
     .pillars{margin:0 0 12px;text-align:center;font:italic 400 17px/1.7 Taviraj,serif;color:var(--gold)}
     .note{max-width:520px;margin:0 auto 40px;text-align:center;color:var(--muted);font-size:13px;line-height:1.8;opacity:.8}
   </style>
@@ -58,42 +61,42 @@
 <body>
   <main class="rm">
     <header>
-      <h1>AI Career Roadmap</h1>
-      <p class="tag">2026–2029</p>
+      <h1>AI/ML Career & Academic Roadmap</h1>
+      <p class="tag">2026–2031</p>
       <div class="divider" style="margin-top:18px"></div>
-      <p class="sub">เส้นทางจากนักศึกษา Computer Science → AI/ML Engineer → AI Research Scientist → เงินเดือน 100,000+ บาท/เดือน</p>
+      <p class="sub">จบปริญญาตรี Computer Science → ทำงาน Software/Backend 1 ปี → ปริญญาโทเชิงวิจัย → AI/ML Engineer → AI Research Scientist</p>
     </header>
 
     <section class="card progress-card" aria-label="ความคืบหน้า Roadmap">
       <div class="progress-title"><h3 id="current-phase">ปีปัจจุบัน</h3><strong id="overall-progress">0%</strong></div>
       <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="progress-fill"></span></div>
       <div class="progress-meta">
-        <div class="metric"><b id="checklist-progress">0/5</b><span>เช็กลิสต์</span></div>
-        <div class="metric"><b id="project-progress">0/4</b><span>โปรเจกต์</span></div>
+        <div class="metric"><b id="checklist-progress">0/10</b><span>เช็กลิสต์</span></div>
+        <div class="metric"><b id="project-progress">0/5</b><span>โปรเจกต์</span></div>
         <div class="metric"><b id="gpa-progress">0%</b><span>GPA</span></div>
+        <div class="metric"><b id="score-progress">0%</b><span>คะแนนภาษา</span></div>
       </div>
     </section>
 
     <h2>เส้นทางการเติบโต</h2>
     <ol class="tl">
-      <li class="card step"><p class="tag">ปี 1 (2026–ต้น 2027)</p><h3>Foundation</h3><p>Python · OOP · Git · Algebra · Matrix · Vector</p></li>
-      <li class="card step"><p class="tag">ปี 2 (2027)</p><h3>Data + Machine Learning</h3><p>SQL · NumPy · Pandas · Statistics · Scikit-learn · ML Projects + เริ่มทำวิจัย</p></li>
-      <li class="card step"><p class="tag">ปี 3 (2028)</p><h3>Deep Learning + Research</h3><p>PyTorch · CNN · NLP · Transformer · ฝึกงาน AI R&amp;D · Research Paper</p></li>
-      <li class="card step"><p class="tag">ปี 4 (2029)</p><h3>Professional AI Engineering</h3><p>Docker · FastAPI · Cloud · MLOps · Portfolio · สมัครงาน · สมัครทุนปริญญาโท</p></li>
-      <li class="card step"><p class="tag">เป้าหมาย 30K–50K บาท/เดือน</p><h3>Junior AI / ML Engineer</h3></li>
-      <li class="card step"><p class="tag">ประสบการณ์ 2–4 ปี · เป้าหมาย 50K–80K</p><h3>ML Engineer</h3></li>
-      <li class="card step featured"><p class="tag">ประสบการณ์ 4–6 ปี · เป้าหมาย 80K–130K</p><h3>Senior ML Engineer</h3><p>เป้าหมายหลัก: 100K+</p></li>
-      <li class="card step"><p class="tag">ระยะยาว</p><h3>AI Research Scientist / Principal AI Engineer</h3><p>Research · Innovation · PhD · International Career</p></li>
+      <li class="card step"><p class="tag">ปี 1 · 2026</p><h3>Computer Science Foundation</h3><p>Python · OOP · Git/GitHub · Algebra · Functions · Discrete Math · SQL · DSA พื้นฐาน · TOEIC 500–600 · GPA 3.50+</p></li>
+      <li class="card step"><p class="tag">ปี 2 · 2027</p><h3>Software Engineering & Mathematics</h3><p>Backend/FastAPI · PostgreSQL · Data Structures &amp; Algorithms · Linux · Testing · Linear Algebra · Calculus · Probability · Statistics · TOEIC 650–750</p></li>
+      <li class="card step"><p class="tag">ปี 3 · 2028</p><h3>AI/ML & Research</h3><p>ML Evaluation · Feature Engineering · PyTorch · Deep Learning · NLP/CV · Model Deployment · Literature Review · Reproduction · TOEIC 750–850</p></li>
+      <li class="card step"><p class="tag">ปี 4 · 2029</p><h3>Professional Engineering & Graduation</h3><p>Advanced Backend · Docker · Cloud · CI/CD · MLOps · Internship · Technical Interview · Academic CV · จบ CS · TOEIC 800–900</p></li>
+      <li class="card step featured"><p class="tag">2030 · ทำงานปี 1</p><h3>Junior Software / Backend Engineer</h3><p>ทำงานจริง · สะสมผลงานและเงินออม · Academic English · IELTS/TOEFL · Resume · Recommendation Letters · สมัครทุนและปริญญาโท</p></li>
+      <li class="card step"><p class="tag">2031+</p><h3>Research Master's in AI/ML/CS</h3><p>Thesis หรือ Research Track · ทำวิจัย reproducible · สร้างผลงานวิชาการ · เลือกต่อ PhD หรือทำงานต่อ</p></li>
+      <li class="card step"><p class="tag">ระยะยาว</p><h3>Senior AI Engineer / AI Research Scientist</h3><p>Production AI Systems · Research · PhD หากต้องการ · Innovation · International Career</p></li>
     </ol>
 
     <h2>ทักษะหลักที่ต้องผ่าน</h2>
     <div class="skills">
-      <section class="card"><h3>1. Programming</h3><p class="chain"><span>Python</span><span>OOP</span><span>Data Structures &amp; Algorithms</span><span>SQL</span><span>Git</span></p></section>
-      <section class="card"><h3>2. Mathematics</h3><p class="chain"><span>Algebra</span><span>Linear Algebra</span><span>Calculus</span><span>Probability</span><span>Statistics</span></p></section>
-      <section class="card"><h3>3. AI / Machine Learning</h3><p class="chain"><span>NumPy</span><span>Pandas</span><span>Scikit-learn</span><span>PyTorch</span><span>Deep Learning</span><span>LLM</span></p></section>
-      <section class="card"><h3>4. Engineering</h3><p class="chain"><span>Linux</span><span>Docker</span><span>FastAPI</span><span>Cloud</span><span>MLOps</span><span>Deployment</span></p></section>
-      <section class="card"><h3>5. Research</h3><p class="chain"><span>Paper Reading</span><span>Experiment Design</span><span>Evaluation</span><span>Research Writing / Publication</span></p></section>
-      <section class="card"><h3>6. English &amp; Communication</h3><p class="chain"><span>English Fundamentals</span><span>IELTS Preparation</span><span>Technical Reading</span><span>Academic Writing</span><span>Presentation</span></p></section>
+      <section class="card"><h3>1. Programming & CS</h3><p class="chain"><span>Python</span><span>OOP</span><span>DSA</span><span>SQL</span><span>Linux</span><span>Git/GitHub</span></p></section>
+      <section class="card"><h3>2. Mathematics</h3><p class="chain"><span>Algebra</span><span>Functions</span><span>Discrete Math</span><span>Calculus</span><span>Linear Algebra</span><span>Probability &amp; Statistics</span><span>Optimization</span></p></section>
+      <section class="card"><h3>3. Software Engineering</h3><p class="chain"><span>Backend API</span><span>PostgreSQL</span><span>Testing</span><span>Docker</span><span>Cloud</span><span>CI/CD</span><span>MLOps</span></p></section>
+      <section class="card"><h3>4. AI / Machine Learning</h3><p class="chain"><span>NumPy</span><span>Pandas</span><span>Scikit-learn</span><span>Model Evaluation</span><span>PyTorch</span><span>Deep Learning</span><span>NLP/CV</span><span>Deployment</span></p></section>
+      <section class="card"><h3>5. Research</h3><p class="chain"><span>Paper Reading</span><span>Reproduction</span><span>Experiment Design</span><span>Baseline/Ablation</span><span>Reproducibility</span><span>Academic Writing</span></p></section>
+      <section class="card"><h3>6. English & Career</h3><p class="chain"><span>TOEIC 850</span><span>IELTS 6.5–7.0 / TOEFL</span><span>Technical English</span><span>Resume</span><span>Interview</span><span>Academic CV</span><span>SoP</span></p></section>
     </div>
 
     <h2>Projects</h2>
@@ -102,27 +105,37 @@
       <article class="card project-card empty"><h3>ช่องโปรเจกต์ 2</h3><p>เตรียมขึ้น GitHub Portfolio</p></article>
       <article class="card project-card empty"><h3>ช่องโปรเจกต์ 3</h3><p>เตรียมขึ้น GitHub Portfolio</p></article>
       <article class="card project-card empty"><h3>ช่องโปรเจกต์ 4</h3><p>เตรียมขึ้น GitHub Portfolio</p></article>
+      <article class="card project-card empty"><h3>ช่องโปรเจกต์ 5</h3><p>โปรเจกต์เสริมตามเป้าหมาย 4–5 ชิ้น</p></article>
     </div>
 
-    <h2>เป้าหมายผลงานก่อนจบปี 2029</h2>
+    <h2>Checklist หลัก</h2>
     <div class="goals card">
-      <label class="goal"><input type="checkbox"><span>Machine Learning Projects 2–3 ชิ้น</span></label>
-      <label class="goal"><input type="checkbox"><span>Deep Learning Projects 2 ชิ้น</span></label>
-      <label class="goal"><input type="checkbox"><span>Research Project อย่างน้อย 1 ชิ้น</span></label>
-      <label class="goal"><input type="checkbox"><span>ฝึกงาน AI R&amp;D อย่างน้อย 1 ครั้ง</span></label>
-      <label class="goal"><input type="checkbox"><span>IELTS 6.5–7.0</span></label>
+      <label class="goal"><input type="checkbox"><span>Academic: GPA 3.50+ และวางแผนรายวิชา CS/AI</span></label>
+      <label class="goal"><input type="checkbox"><span>Programming: Python, OOP, Git/GitHub, DSA, SQL, Linux และ Backend API</span></label>
+      <label class="goal"><input type="checkbox"><span>Mathematics: Algebra, Functions, Discrete Math, Calculus, Linear Algebra, Probability และ Statistics</span></label>
+      <label class="goal"><input type="checkbox"><span>AI/ML: NumPy/Pandas, Scikit-learn, Evaluation, PyTorch, Deep Learning และ Deployment</span></label>
+      <label class="goal"><input type="checkbox"><span>Engineering: Testing, Docker, PostgreSQL, Cloud, CI/CD และ MLOps</span></label>
+      <label class="goal"><input type="checkbox"><span>Research: อ่าน Paper, Reproduction, Experiment, Baseline/Ablation และ Research Portfolio</span></label>
+      <label class="goal"><input type="checkbox"><span>Career: Resume, GitHub Portfolio, Internship, Technical Interview และสมัครงาน</span></label>
+      <label class="goal"><input type="checkbox"><span>Work Experience: ทำงาน Software/Backend 1 ปีและเก็บหลักฐานผลงาน</span></label>
+      <label class="goal"><input type="checkbox"><span>Graduate Study: Academic CV, SoP, Recommendation Letters, หลักสูตรและทุนทางการ</span></label>
+      <label class="goal"><input type="checkbox"><span>ภาษา: TOEIC 850 และเตรียม IELTS Academic 6.5–7.0/TOEFL ตามข้อกำหนด</span></label>
     </div>
-    <label class="gpa-field" for="gpa-input"><span>GPA ปัจจุบัน</span><input id="gpa-input" type="number" min="0" max="4" step="0.01" placeholder="0.00"><span>/ 4.00</span></label>
+    <div class="score-fields">
+      <label class="score-field" for="gpa-input"><span>GPA</span><input id="gpa-input" type="number" min="0" max="4" step="0.01" placeholder="0.00"><span>/ 4.00</span></label>
+      <label class="score-field" for="toeic-input"><span>TOEIC</span><input id="toeic-input" type="number" min="0" max="990" step="5" placeholder="0"><span>/ 990</span></label>
+    </div>
 
     <h2>หลักสำคัญ</h2>
-    <p class="pillars">Python + Mathematics + Machine Learning + Research + Engineering</p>
-    <p class="note">คือ 5 เสาหลักที่ช่วยพัฒนาไปสู่การเป็น AI Research Scientist และเพิ่มโอกาสไปถึงเป้าหมายเงินเดือน 100,000+ บาท/เดือน<br>ช่วงเงินเดือนเป็นเป้าหมายประมาณการสำหรับวางแผนอาชีพ ไม่ใช่การรับประกันรายได้ ระยะเวลาและเงินเดือนจริงขึ้นอยู่กับทักษะ ประสบการณ์ บริษัท และตลาดแรงงาน</p>
+    <p class="pillars">Computer Science + Software Engineering + Mathematics + AI/ML + Research</p>
+    <p class="note">แผนเป็นเครื่องมือสำหรับติดตามความก้าวหน้า ไม่ใช่ข้อบังคับควรปรับตามหลักสูตร ทุน คะแนนและโอกาสจริง<br>ตรวจสอบข้อกำหนด GPA, IELTS/TOEFL, GRE และ Deadline กับแหล่งทางการของมหาวิทยาลัยและทุนทุกครั้ง</p>
 
     <nav class="links" aria-label="นำทาง"><a class="link" href="/">กลับหน้าหลัก</a></nav>
   </main>
   <script>
     const boxes=[...document.querySelectorAll('.goal input')];
     const gpaInput=document.querySelector('#gpa-input');
+    const toeicInput=document.querySelector('#toeic-input');
     const projectCount=document.querySelectorAll('#project-list .project-card:not(.empty)').length;
     let saved=[];
     try{const value=JSON.parse(localStorage.getItem('rm-goals')||'[]');saved=Array.isArray(value)?value:[];}catch(e){saved=[]}
@@ -131,22 +144,27 @@
       b.onchange=()=>{try{localStorage.setItem('rm-goals',JSON.stringify(boxes.map(x=>x.checked)))}catch(e){};updateProgress()};
     });
 
-    let savedGpa='';
-    try{savedGpa=localStorage.getItem('rm-gpa')||''}catch(e){savedGpa=''}
+    let savedGpa='',savedToeic='';
+    try{savedGpa=localStorage.getItem('rm-gpa')||'';savedToeic=localStorage.getItem('rm-toeic')||''}catch(e){savedGpa='';savedToeic=''}
     gpaInput.value=savedGpa;
+    toeicInput.value=savedToeic;
     gpaInput.oninput=()=>{try{localStorage.setItem('rm-gpa',gpaInput.value)}catch(e){};updateProgress()};
+    toeicInput.oninput=()=>{try{localStorage.setItem('rm-toeic',toeicInput.value)}catch(e){};updateProgress()};
 
     function updateProgress(){
       const checklistCount=boxes.filter(b=>b.checked).length;
       const checklistPercent=checklistCount/boxes.length*100;
-      const projectPercent=Math.min(projectCount/4*100,100);
+      const projectPercent=Math.min(projectCount/5*100,100);
       const gpa=Math.max(0,Math.min(Number(gpaInput.value)||0,4));
       const gpaPercent=gpa/4*100;
-      const overall=Math.round((checklistPercent+projectPercent+gpaPercent)/3);
+      const toeic=Math.max(0,Math.min(Number(toeicInput.value)||0,990));
+      const scorePercent=toeic/850*100;
+      const overall=Math.round((checklistPercent+projectPercent+gpaPercent+scorePercent)/4);
 
       document.querySelector('#checklist-progress').textContent=`${checklistCount}/${boxes.length}`;
-      document.querySelector('#project-progress').textContent=`${projectCount}/4`;
+      document.querySelector('#project-progress').textContent=`${projectCount}/5`;
       document.querySelector('#gpa-progress').textContent=`${Math.round(gpaPercent)}%`;
+      document.querySelector('#score-progress').textContent=`${Math.round(Math.min(scorePercent,100))}%`;
       document.querySelector('#overall-progress').textContent=`${overall}%`;
       document.querySelector('#progress-fill').style.width=`${overall}%`;
       const bar=document.querySelector('.progress-bar');
@@ -156,8 +174,10 @@
       let phase='ระยะยาว';
       if(year===2026)phase='ปี 1 · Foundation';
       if(year===2027)phase='ปี 2 · Data + Machine Learning';
-      if(year===2028)phase='ปี 3 · Deep Learning + Research';
-      if(year>=2029)phase='ปี 4 · Professional AI Engineering';
+      if(year===2028)phase='ปี 3 · AI/ML + Research';
+      if(year===2029)phase='ปี 4 · Professional Engineering + Graduation';
+      if(year===2030)phase='2030 · ทำงาน Software/Backend 1 ปี';
+      if(year>=2031)phase='2031+ · Research Master / PhD Option';
       document.querySelector('#current-phase').textContent=`${year} · ${phase}`;
     }
     updateProgress();
